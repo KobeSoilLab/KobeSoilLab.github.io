@@ -3,14 +3,14 @@ layout: page
 cover-image: /assets/img/soulofsoil.png
 ---
 ***
-_25-26 October 2026_  
+_3-4 December 2026_  
 ### 学会発表
 [2026年度日本土壌肥料学会　関西支部講演会](https://jssspn.jp/info-branch-20260619_01/)に参加し，2名が発表を行いました。下谷君は去年に引き続き優秀発表賞を受賞しました！  
 * 「デルタ型マングローブの土壌有機物の形態別分子組成について」M2 下谷　**優秀発表賞**
 * 「固体炭素の汚染土壌中の重金属類挙動への影響」M2 井上
 
 ***
-_25-26 October 2026_  
+_2-4 November 2026_  
 ### 学会発表
 [日本腐植物質学会 第42回講演会](https://www.humic-substances.jp/meeting/20260602-950/)に参加し，6名が発表を行いました。瀬戸田さんは初の学会参加でした。  
 * 「水系腐植物質の標準試料：琵琶湖フルボ酸の頒布について」藤嶽教授
@@ -20,6 +20,12 @@ analysis for Black Carbon quantification in humic acids and soils」D1 Lorena
 * 「土壌有機物の特徴付けにおけるpH 別ピロリン酸抽出法の利用可能性の検証」D1 吉田
 * 「Characterization of organic matter in mangrove soils using sequential extraction」D1 荘
 * 「二次元NMR を用いた琵琶湖溶存有機物組成の解析」B4 瀬戸田
+
+* ***
+_28 October 2026_  
+### 研究室行事
+圃場の草刈りをしました。去年に引き続き草刈り機の導入で超時短でした。新ガラス室はそろそろ完成です。  
+<img src="/assets/img/IMG20260522101156.jpg" alt="image"><img src="/assets/img/IMG20260522103335.jpg" alt="image">
 
 ***
 _1 October 2026_  
