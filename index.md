@@ -25,7 +25,7 @@ analysis for Black Carbon quantification in humic acids and soils」D1 Lorena
 _28 October 2026_  
 ### 研究室行事
 圃場の草刈りをしました。去年に引き続き草刈り機の導入で超時短でした。新ガラス室はそろそろ完成です。  
-<img src="/assets/img/IMG20260522101156.jpg" alt="image"><img src="/assets/img/IMG20260522103335.jpg" alt="image">
+<img src="/assets/img/IMG20261028093758.jpg" alt="image"><img src="/assets/img/IMG20261028121625.jpg" alt="image">
 
 ***
 _1 October 2026_  
