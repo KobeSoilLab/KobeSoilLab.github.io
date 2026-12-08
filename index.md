@@ -42,7 +42,7 @@ _17-18 September 2026_
 _8-10 September 2026_  
 ### 学会発表
 [日本土壌肥料学会2026年度東北大会](https://www.jssspn.org/2026)に参加し，6名が発表を行いました。  
-* 「注意！それは全部組成データ」木田准教授
+* 「注意！それは全部組成データ」木田准教授 **ミニシンポ**
 * 「被覆肥料の被膜殻がシマミミズ（Eisenia fetida）の回避行動および生育に与える影響」鈴木助教
 * 「Comparison of high-performance liquid chromatography and total organic carbon analysis for Black Carbon
 quantification in soils」D1 Lorena
