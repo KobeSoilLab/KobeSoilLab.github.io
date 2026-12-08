@@ -3,9 +3,58 @@ layout: page
 cover-image: /assets/img/soulofsoil.png
 ---
 ***
+_25-26 October 2026_  
+### 学会発表
+[2026年度日本土壌肥料学会　関西支部講演会](https://jssspn.jp/info-branch-20260619_01/)に参加し，2名が発表を行いました。下谷君は去年に引き続き優秀発表賞を受賞しました！  
+* 「デルタ型マングローブの土壌有機物の形態別分子組成について」M2 下谷　**優秀発表賞**
+* 「固体炭素の汚染土壌中の重金属類挙動への影響」M2 井上
+
+***
+_25-26 October 2026_  
+### 学会発表
+[日本腐植物質学会 第42回講演会](https://www.humic-substances.jp/meeting/20260602-950/)に参加し，6名が発表を行いました。瀬戸田さんは初の学会参加でした。  
+* 「水系腐植物質の標準試料：琵琶湖フルボ酸の頒布について」藤嶽教授
+* 「底質懸濁培養系における酸化還元反応に伴う溶存有機物組成の経時変化解析」木田准教授
+* 「Comparison of high-performance liquid chromatography and total organic carbon
+analysis for Black Carbon quantification in humic acids and soils」D1 Lorena
+* 「土壌有機物の特徴付けにおけるpH 別ピロリン酸抽出法の利用可能性の検証」D1 吉田
+* 「Characterization of organic matter in mangrove soils using sequential extraction」D1 荘
+* 「二次元NMR を用いた琵琶湖溶存有機物組成の解析」B4 瀬戸田
+
+***
 _1 October 2026_  
 ### 新メンバー
 新3回生が3名配属されました！また，莊さんが博士課程に進学しました。学生23名です。技術補佐員の馬路さんもメンバーとして加入しました！
+
+***
+_17-18 September 2026_  
+### 学会発表
+[日本地球化学会 第73回年会](https://www.geochem.jp/cf/2026conf/)に参加し，木田准教授が招待講演を行いました。FT-ICR MSを用いた天然有機物の分子組成解析の実際と注意点に関する発表です。  
+* 「超高分解能質量分析で読み解く溶存有機物の分子多様性：琵琶湖を例とした解析の実践と課題」木田准教授　**招待講演**
+
+_8-10 September 2026_  
+### 学会発表
+[日本土壌肥料学会2026年度東北大会](https://www.jssspn.org/2026)に参加し，6名が発表を行いました。  
+* 「注意！それは全部組成データ」木田准教授
+* 「被覆肥料の被膜殻がシマミミズ（Eisenia fetida）の回避行動および生育に与える影響」鈴木助教
+* 「Comparison of high-performance liquid chromatography and total organic carbon analysis for Black Carbon
+quantification in soils」D1 Lorena
+* 「pH 別ピロリン酸抽出法を用いた土壌有機物の特徴付け」D1 吉田
+* 「Characterization of organic matter in mangrove soils using sequential extraction」M2 荘
+* 「デルタ型マングローブの土壌有機物の形態別分子組成解析」M2 下谷
+
+***
+_23-28 August 2026_  
+### 学会発表
+[IHSS&IWA26](https://www.ihss-iwa2026.com/)に参加し，2名が発表を行いました。ロレさんは初の国際学会発表でした。  
+* 「Reframing Natural Organic Matter Research Through Compositional Data Analysis」木田准教授
+* 「Estimation of Black Carbon in a Humic Acid Inventory and Evaluation of an Alternative BPCA Methodology」D1 Lorena
+
+***
+_3-7 August 2026_  
+### 学会発表
+[AOGS2026](https://www.asiaoceania.org/AOGS2026/Home)に参加し，木田准教授が招待講演を行いました。[組成データ解析の総説](https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1724142/full)に関する発表です。  
+* 「NOM Data Are Compositional: And This Is Not Optional」木田准教授　**招待講演**
 
 ***
 _22 May 2026_  
